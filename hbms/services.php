@@ -104,7 +104,7 @@ include('includes/dbconnection.php');
 			<div class="services">
 	<div class="container">
 		<div class="services-main">
-				<h2>Facilities</h2>
+				<h2>Facility</h2>
 			<div class="services1">
 				<?php
 $sql="SELECT * from tblfacility";
